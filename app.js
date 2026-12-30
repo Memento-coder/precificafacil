@@ -39,7 +39,10 @@ function render() {
   $('#err').textContent = e || ''; $('#out').hidden = !!e;
   if (e) return;
   const r = calc(i);
-  for (const k of ['price', 'mat', 'labor', 'profit', 'pocket', 'batch']) $('#' + k).textContent = brl.format(r[k]);
+  const n = i.units;
+  $('#n').textContent = n; $('#price').textContent = brl.format(r.price);
+  for (const k of ['mat', 'labor', 'profit', 'pocket']) { $('#u_' + k).textContent = brl.format(r[k]); $('#t_' + k).textContent = brl.format(r[k] * n); }
+  $('#t_rev').textContent = brl.format(r.price * n);
   $('#hint').textContent = `Uma margem de ${i.margin}% sobre o preço equivale a ${Math.round(r.markup * 100)}% sobre o custo. "Fica com você" soma o pagamento do seu trabalho e o lucro do negócio.`;
 }
 const snap = () => ({ name: clip($('#name').value, 60), items: [...ing.children].map(({ f }) => [f.name.value, f.bq.value, f.bu.value, f.paid.value, f.uq.value, f.uu.value]), ...Object.fromEntries(F.map((k) => [k, clip($('#' + k).value, 20)])) });

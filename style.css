@@ -25,3 +25,4 @@ dt{margin:0}dd{margin:0;font-weight:700}
 .big dd{font:700 2.4rem/1.1 "Iowan Old Style",Palatino,Georgia,serif}
 .sum{padding-top:.5rem;border-top:2px solid var(--line)}
 #saved{list-style:none;padding:0;display:grid;gap:.5rem}#saved li{display:flex;gap:.5rem}#saved li button:first-child{flex:1;text-align:left}
+h3{font-size:1rem;margin:1.25rem 0 .5rem}

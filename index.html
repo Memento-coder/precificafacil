@@ -29,14 +29,22 @@
 <label>Margem de lucro sobre o preço (%)<input id="margin" inputmode="decimal" placeholder="Ex.: 30"></label>
 <p class="hint">Com 30%, de cada R$ 100 vendidos, R$ 30 são lucro do negócio.</p></section>
 <section class="result" aria-live="polite"><h2>Resultado</h2><p id="err" role="alert"></p>
-<dl id="out" hidden>
-<div class="big"><dt>Preço sugerido por unidade</dt><dd id="price"></dd></div>
-<div><dt>Ingredientes e outros custos</dt><dd id="mat"></dd></div>
-<div><dt>Seu trabalho</dt><dd id="labor"></dd></div>
-<div><dt>Lucro do negócio</dt><dd id="profit"></dd></div>
-<div class="sum"><dt>Fica com você (trabalho + lucro)</dt><dd id="pocket"></dd></div>
-<div><dt>Custo da receita inteira</dt><dd id="batch"></dd></div></dl>
-<p class="hint" id="hint"></p></section>
+<div id="out" hidden>
+<dl><div class="big"><dt>Preço sugerido por unidade</dt><dd id="price"></dd></div></dl>
+<h3>Por unidade (1 produto)</h3>
+<dl>
+<div><dt>Ingredientes e outros custos</dt><dd id="u_mat"></dd></div>
+<div><dt>Seu trabalho</dt><dd id="u_labor"></dd></div>
+<div><dt>Lucro do negócio</dt><dd id="u_profit"></dd></div>
+<div class="sum"><dt>Fica com você (trabalho + lucro)</dt><dd id="u_pocket"></dd></div></dl>
+<h3>Receita inteira (<span id="n"></span> unidades)</h3>
+<dl>
+<div><dt>Faturamento vendendo tudo</dt><dd id="t_rev"></dd></div>
+<div><dt>Ingredientes e outros custos</dt><dd id="t_mat"></dd></div>
+<div><dt>Seu trabalho</dt><dd id="t_labor"></dd></div>
+<div><dt>Lucro do negócio</dt><dd id="t_profit"></dd></div>
+<div class="sum"><dt>Fica com você (trabalho + lucro)</dt><dd id="t_pocket"></dd></div></dl>
+<p class="hint" id="hint"></p></div></section>
 <section><div class="actions"><button type="button" id="save">Salvar produto</button></div>
 <h2>Produtos salvos</h2><ul id="saved"></ul>
 <button type="button" id="wipe" class="ghost">Apagar todos os meus dados</button>
